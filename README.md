@@ -29,3 +29,6 @@ The included `README.txt` explains every control. To build from source, see `BUI
 
 ## Credits and license
 Unofficial project, not endorsed by the mGBA or melonDS teams. No games or system files are included. Released under GPL-3.0.
+
+## Disclaimer 
+This was made with help you AI.
