@@ -1,0 +1,40 @@
+MINI MELON 1.00.00 - BUILD GUIDE
+
+You only need this to build the app from source. To just play, download the app from Releases.
+
+BUILT WITH
+  mGBA 0.10.5
+    https://github.com/mgba-emu/mgba/tree/0.10.5
+  melonDS 1.1, commit 068ef39083b4983819ee4ee25c748ff4be59f049
+    https://github.com/melonDS-emu/melonDS/tree/068ef39083b4983819ee4ee25c748ff4be59f049
+  SDL 2.30.10
+    https://github.com/libsdl-org/SDL/releases/tag/release-2.30.10
+  SDL_ttf 2.22.0
+    https://github.com/libsdl-org/SDL_ttf/releases/tag/release-2.22.0
+
+WHAT YOU NEED
+  A Linux system (the program it produces is for 64-bit Windows).
+  mingw-w64 and cmake. On Ubuntu:
+    sudo apt install mingw-w64 cmake make
+
+FOLDER LAYOUT
+  Put these side by side in one folder, with exactly these names:
+    mgba-0.10.5/       mGBA source
+    melonDS-master/    melonDS source (rename the downloaded folder to this)
+    SDL2-2.30.10/      from SDL2-devel-2.30.10-mingw.tar.gz
+    SDL2_ttf-2.22.0/   from SDL2_ttf-devel-2.22.0-mingw.tar.gz
+    minimelon/         this project's source (main.c, build.sh and so on)
+
+  The two "devel ... mingw" files are on the SDL release pages above.
+
+BUILD
+  From the folder that holds all five:
+    sh minimelon/build.sh
+
+  This creates MiniMelon.exe in that folder.
+  To run it, keep font.ttf beside it (included in the released app).
+
+NOTES
+  See minimelon/README.txt for how the code is organised.
+  If you distribute a build, also provide the matching source of mGBA, melonDS,
+  SDL and SDL_ttf, and keep the license files.
